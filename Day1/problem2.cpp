@@ -1,5 +1,8 @@
 //  125. Valid Palindrome
 
+// TC: O(n)
+//  SC: O(1)
+
 class Solution {
 public:
     bool isPalindrome(string s) {

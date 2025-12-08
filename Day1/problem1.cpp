@@ -1,5 +1,8 @@
 // 344. Reverse String
 
+// TC: O(n)
+//  SC: O(1)
+
 class Solution {
 public:
     void reverseString(vector<char>& s) {
@@ -15,7 +18,7 @@ public:
             s[right] = temp;
             left++;
             right--;
-            
+
         }
         
     }

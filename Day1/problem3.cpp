@@ -1,5 +1,8 @@
 //   167. Two Sum II - Input Array Is Sorted
 
+// TC: O(n)
+//  SC: O(1)
+
 class Solution {
 public:
     vector<int> twoSum(vector<int>& numbers, int target) {
