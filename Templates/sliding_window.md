@@ -7,6 +7,7 @@ for (int right = 0; right < n; right++) {
 
     while (window_is_invalid) {
         2. Shrink from the left
+        
         left++;
     }
 
